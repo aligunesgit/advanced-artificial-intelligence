@@ -19,7 +19,7 @@ Retrieval selects existing information. Generation produces an output. Tool use 
 
 Generative models produce text, images, audio, or other outputs. A language model predicts tokens from context; tokens are pieces of text. A **prompt** supplies instructions and context to a model.
 
-A GAN trains a generator alongside a discriminator. A diffusion model learns a denoising process. These are different approaches to generation; [M8](../m8_generative_models/README.md) studies GANs in detail.
+A GAN trains a generator alongside a discriminator. A diffusion model learns a denoising process. These are different approaches to generation. Generation is mentioned here as background; it is not one of the three covered course modules recorded in the revised sequence.
 
 ## RAG and agents
 
@@ -48,4 +48,4 @@ A polished paragraph does not answer these questions. Measure the behavior neede
 
 Design an assistant for your department. Name its inputs, one information source, one possible tool, and one check that demonstrates success.
 
-**Previous: [AI in engineering](engineering.md) · Next: [M1: Deep learning foundations →](../m1_foundations/README.md)**
+**Previous: [AI in engineering](engineering.md) · Next: [Module 1: Classic Machine Learning →](../m1_foundations/README.md)**

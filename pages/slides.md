@@ -1,3 +1,3 @@
-# Slides
+# Slides and teaching notes
 
-Slide decks have not yet been prepared. Each module README currently provides objectives, core concepts, a derivation task, a lab brief, and discussion prompts. Use the module pages as the teaching outline; do not treat this page as a link to completed decks.
+The current module pages summarize the course content covered: [classic machine learning](../m1_foundations/README.md), [deep learning](../m2_optimization/README.md), and [RAG](../m3_cnn/README.md). The [student project presentation guide](project-presentations.md) supports the remaining class sessions.
