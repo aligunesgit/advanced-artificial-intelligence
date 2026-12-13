@@ -2,8 +2,6 @@
 
 **Course status:** covered in class.
 
-Reference slides: [Retrieval-Augmented Generation masterclass](../Masterclass-Retrieval-augmented-generation.pdf).
-
 ## Scope
 
 This module studies the RAG architecture: finding relevant external information and supplying it to a language model so that its response can use a task-specific knowledge base.
