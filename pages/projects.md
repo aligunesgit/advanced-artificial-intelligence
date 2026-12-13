@@ -16,8 +16,6 @@ Each project must submit a report describing:
 - Limitations and next steps
 - References
 
-The instructor will announce the report format, length, and deadline.
-
 ## Presentation structure
 
 1. Research question and motivation
