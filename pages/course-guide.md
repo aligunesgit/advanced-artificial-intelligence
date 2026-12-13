@@ -24,6 +24,28 @@ Students should be able to:
 3. Describe the stages of a RAG pipeline and assess retrieval and answer grounding.
 4. Present a project question, method, evidence, and limitations clearly.
 
+## Assessment
+
+The course has two required assessment activities:
+
+| Assessment | Requirement |
+|---|---|
+| Final examination | One final exam. There is no midterm examination. |
+| Project presentation | Each project is presented once during the remaining presentation sessions. |
+
+The instructor will announce the exam date, presentation schedule, time limits, and assessment weights or criteria.
+
+## Mandatory project requirements
+
+Every student and every project must complete all of the following:
+
+1. **Email a GitHub account link.** Each student must email the instructor the URL of their GitHub profile/account for the project. This applies to every student, including students working in a group. The instructor will provide the email address and deadline.
+2. **Submit a project report.** Each project must have a written report as a required project output. The report should document the research question, motivation, data, method, experimental setup, results, interpretation, limitations, and references. The instructor will announce the report format, length, and deadline.
+3. **Submit the project to one scholarly venue.** Each project must be submitted to one conference or one journal. This submission is mandatory. The requirement is to submit the work; acceptance or publication is not guaranteed and is not stated as a course requirement. The instructor will announce any venue-selection guidance and the submission deadline.
+4. **Give one project presentation.** Each project must be presented once during the scheduled project presentation sessions. Follow the [presentation guide](project-presentations.md).
+
+The GitHub link, report, conference or journal submission, and presentation are required project deliverables. Missing any required deliverable means the project requirements are incomplete. Detailed grading weights and criteria will be announced by the instructor.
+
 ## Course materials
 
-The module pages summarize the three covered topic areas. Presentation guidance is provided for the remaining class sessions. Assessment weights, presentation dates, and other administrative details are not specified in these notes; consult the instructor for confirmed information.
+The module pages summarize the three covered topic areas. Presentation guidance is provided for the remaining class sessions. See [student projects and presentations](projects.md) for a concise summary of the project requirements.
