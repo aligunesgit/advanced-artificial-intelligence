@@ -23,4 +23,8 @@ Students can explain the components of a basic RAG system, trace a question thro
 
 Use a small, permitted document collection and a set of representative questions. Inspect retrieved passages before judging answers. Record whether the expected evidence was retrieved and whether the response is supported by that evidence.
 
+## Further reading
+
+- [What Is Retrieval Augmented Generation (RAG)? A Complete Guide](https://www.datacamp.com/blog/what-is-retrieval-augmented-generation-rag) — DataCamp overview of the RAG pipeline, applications, implementation challenges, and advanced techniques.
+
 **Next: [Student project presentations](../pages/project-presentations.md)**
